@@ -1,0 +1,297 @@
+/* 폰트 및 색상 설정 */
+
+/* 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #000;
+}
+
+header {
+    padding: 32px;
+}
+
+img {
+    /* 이미지 전체 사이즈
+    스마트폰 사이즈에서 데스크탑 사이즈변경 */
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+    /* 베리티컬 미들 : 인라인 요소 또는 테이블 셀 요소(td)
+    안에서 해당 요소의 수직 정렬을 가운데로 맞추는 속성.
+    텍스트나 이미지 수직중앙 정렬 */
+}
+
+footer {
+    padding: 20px 30px;
+}
+
+
+body {
+    margin-left: auto;
+    margin-right: auto;
+    /* margin-left,margin-roght
+    css상에서 요소를 수평 가운데 정렬.
+    양쪽 마진을 자동으로 설정해서 브라우저가 남는 공간을
+    좌우 균등하게 만들어서 요소들을 가운데 정렬시킨다. */
+}
+/* 초기화 끝 */
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 헤더 */
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 0;
+}
+
+.hamburger {
+  font-size: 28px;
+  cursor: pointer;
+  display: block;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 200;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  padding: 10px;
+}
+
+.hamburger{
+  font-size: 28px;
+  cursor: pointer;
+  display: block;
+}
+.nav-menu {
+  display: none;
+  list-style: none;
+}
+
+
+.nav-menu li {
+    padding: 10px;
+    display: inline-block;
+}
+
+
+
+/* 메인 비주얼 */
+.hero {
+  background-image: url(../source/메인.PNG);
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding:20px;
+}
+
+.hero-text h2 {
+  font-size: 40px;
+}
+
+.hero-text p {
+  font-size: 26px;
+  margin: 20px;
+}
+
+.btn {
+  display: inline-block;
+  border: 1px solid #fff;
+  padding: 6px 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 60px;
+}
+
+/* 룩북 */
+.lookbook {
+  padding: 3rem 0;
+}
+
+.lookbook h3,
+.articles h3,
+.newsletter h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.lookbook-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.look-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.look-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 50%; 
+  z-index: 0;
+}
+
+.look-item a {
+  position: relative;
+  z-index: 1;
+  color: #000;
+}
+
+.look-item:nth-child(1)::before {
+  background-image: url(../source/미니멀리즘\ 룩.PNG);
+}
+
+.look-item:nth-child(2)::before {
+  background-image: url(../source/스칸트.jpg);
+}
+
+.look-item:nth-child(3)::before {
+  background-image: url(../source/모던유틸리티.jpg);
+}
+
+.look-item:nth-child(4)::before {
+  background-image: url(../source/y2k\ 글램.jpg);
+}
+
+
+/* 기사 */
+.articles {
+  background-color: #fff;
+  padding: 20xp;
+}
+
+.article-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.article-card {
+  background-color: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* 뉴스레터 */
+.newsletter {
+  margin-top: 50px;
+  padding: 50px;
+  color: #000000;
+  text-align: center;
+}
+
+.newsletter form {
+  margin-top: 40px;
+}
+
+.newsletter button {
+  margin-top: 30px;
+  padding: 0.6rem 1rem;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* 푸터 */
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 80px;
+}
+
+/* 반응형 */
+@media (min-width: 768px) {
+    body {
+        max-width: 778px;
+        /* 너비가 768이상일때 바디의 최대너비를 778로 제한 */
+    }
+
+    .hamburger {
+      display: none;
+    }
+    
+    .nav-menu {
+        display: flex;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        padding: 12px 16px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .hero-text h2 {
+        font-size: 28px;
+    }
+
+    .newsletter input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .newsletter button {
+        width: 100%;
+    }
+}
+
+@media(min-width:1024px) {
+    body {
+        max-width: 1200px;
+    }
+
+    .nav-menu {
+        display: flex;
+    }
+
+    .hamburger {
+      display: none;
+    }
+}
